@@ -34,6 +34,7 @@
 <br>
 <h2>Experience</h2>
 <hr />
+<br>
 <h3>AT&T</h3>
 <h3>Earth City, MO</h3>
 <h3>Network Center Technician
