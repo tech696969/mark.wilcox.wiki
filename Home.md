@@ -41,7 +41,7 @@
 <h4>June 2000 to Current</h4>
 <hr />
 
-       <0l>
+       <ol>
 <li>	Conducted analysis to address tier1 issues which led to positive communication.</li>
 <li>	Successfully led key projects which resulted in improved production and troubleshooting.</li>
 <li>	Trained multiple co-workers on flows and comprehension of activities.</li>
