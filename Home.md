@@ -41,13 +41,13 @@
 <h4>June 2000 to Current</h4>
 <hr />
 
-       <ul>
+       <0l>
 <li>	Conducted analysis to address tier1 issues which led to positive communication.</li>
 <li>	Successfully led key projects which resulted in improved production and troubleshooting.</li>
 <li>	Trained multiple co-workers on flows and comprehension of activities.</li>
 <li>	Resolved numerous issues through increased knowledge of the network.</li>
 <li>	Network Center Technician skilled at resolving complex customer service issues in a timely manner.</li>
-        </ul>
+        </ol>
 
 <h2>Accomplishments</h2>
 <hr />
