@@ -37,7 +37,7 @@
 
 <h3>AT&T</h3>
 <h3>Earth City, MO</h3>
-<h3>Network Center Technician
+<h3>Network Center Technician</h3>
 <h4>June 2000 to Current</h4>
 <br>
 
