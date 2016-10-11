@@ -34,7 +34,9 @@
 <br>
 <h2>Experience</h2>
 <hr />
-<h3>AT&T</h3><br><h3>Earth City, MO</h3><br><h3>Network Center Technician</h3><span><h4>June 2000 to Current</h4><br> 
+<h3>AT&T</h3>
+<h3>Earth City, MO</h3>
+<h3>Network Center Technician<span>June 2000 to Current</span></h3>
 
 
        <ul>
@@ -45,6 +47,7 @@
 <li>	Network Center Technician skilled at resolving complex customer service issues in a timely manner.</li>
         </ul>
 <h2>Accomplishments</h2>
+<hr />
         <ul>
 <li>	Always on time.</li>
 <li>	Motivated to produce positive results on a daily basis.</li>
@@ -54,5 +57,6 @@
 <li>	Acted as first point of contact for all major network technical issues.</li>
         </ul>
 <h2>Education</h2>
+<hr />
 <p>Electrical Engineering Technology – Associate Degree</p>
 <p>Certificate in Industrial Electronics</p>
