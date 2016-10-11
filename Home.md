@@ -34,12 +34,12 @@
 <br>
 <h2>Experience</h2>
 <hr />
-<br>
+
 <h3>AT&T</h3>
 <h3>Earth City, MO</h3>
 <h3>Network Center Technician
 <h4>June 2000 to Current</h4>
-
+<br>
 
        <ul>
 <li>	Conducted analysis to address tier1 issues which led to positive communication.</li>
